@@ -9,6 +9,7 @@ const Navbar = () => {
                 Upload Resume
             </Link>
         </nav>
+        // TODO: Add a dropdown menu for user profile and settings in the future
     )
 }
 export default Navbar
